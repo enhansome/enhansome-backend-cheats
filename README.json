@@ -98,7 +98,7 @@
                 "open_issues": 5,
                 "owner": "agarrharr",
                 "repo": "awesome-cli-apps",
-                "stars": 20666,
+                "stars": 20667,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -122,10 +122,10 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2026-10-19T11:47:27Z",
-                "open_issues": 76,
+                "open_issues": 77,
                 "owner": "cdleon",
                 "repo": "awesome-terminals",
-                "stars": 3066,
+                "stars": 3067,
                 "topics": [
                   "bash",
                   "c",
@@ -169,11 +169,11 @@
                 "id": 6731432,
                 "language": "Haskell",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-29T01:07:33Z",
-                "open_issues": 1052,
+                "last_commit": "2026-11-30T02:49:19Z",
+                "open_issues": 1051,
                 "owner": "koalaman",
                 "repo": "shellcheck",
-                "stars": 40403,
+                "stars": 40407,
                 "topics": [
                   "bash",
                   "developer-tools",
@@ -275,7 +275,7 @@
                 "open_issues": 55,
                 "owner": "moul",
                 "repo": "awesome-ssh",
-                "stars": 2881,
+                "stars": 2882,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -352,7 +352,7 @@
                 "open_issues": 62,
                 "owner": "logrotate",
                 "repo": "logrotate",
-                "stars": 1559,
+                "stars": 1560,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:54.254Z"
@@ -383,7 +383,7 @@
                 "open_issues": 445,
                 "owner": "trekhleb",
                 "repo": "javascript-algorithms",
-                "stars": 196768,
+                "stars": 196772,
                 "topics": [
                   "algorithm",
                   "algorithms",
@@ -458,7 +458,7 @@
                 "open_issues": 6,
                 "owner": "egonSchiele",
                 "repo": "grokking_algorithms",
-                "stars": 13765,
+                "stars": 13768,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:54.254Z"
@@ -515,10 +515,10 @@
             "language": "Markdown",
             "license": null,
             "last_commit": "2026-11-19T05:32:02Z",
-            "open_issues": 647,
+            "open_issues": 649,
             "owner": "codecrafters-io",
             "repo": "build-your-own-x",
-            "stars": 566295,
+            "stars": 566491,
             "topics": [
               "awesome-list",
               "free",
@@ -544,11 +544,11 @@
                 "id": 21540759,
                 "language": "Go",
                 "license": "MIT",
-                "last_commit": "2026-11-28T11:51:08Z",
-                "open_issues": 97,
+                "last_commit": "2026-11-30T11:28:44Z",
+                "open_issues": 98,
                 "owner": "avelino",
                 "repo": "awesome-go",
-                "stars": 196618,
+                "stars": 196818,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -716,7 +716,7 @@
                 "open_issues": 170,
                 "owner": "airbnb",
                 "repo": "javascript",
-                "stars": 148021,
+                "stars": 148024,
                 "topics": [
                   "arrow-functions",
                   "es2015",
@@ -752,7 +752,7 @@
                 "open_issues": 139,
                 "owner": "goldbergyoni",
                 "repo": "nodebestpractices",
-                "stars": 105786,
+                "stars": 105787,
                 "topics": [
                   "best-practices",
                   "es6",
@@ -792,7 +792,7 @@
                 "open_issues": 85,
                 "owner": "google",
                 "repo": "styleguide",
-                "stars": 39886,
+                "stars": 39890,
                 "topics": [
                   "cpplint",
                   "style-guide",
@@ -817,7 +817,7 @@
                 "open_issues": 141,
                 "owner": "realpython",
                 "repo": "python-guide",
-                "stars": 29941,
+                "stars": 29943,
                 "topics": [
                   "book",
                   "guide",
@@ -842,7 +842,7 @@
                 "open_issues": 39,
                 "owner": "uber-go",
                 "repo": "guide",
-                "stars": 17805,
+                "stars": 17806,
                 "topics": [
                   "best-practices",
                   "go",
@@ -899,7 +899,7 @@
                 "open_issues": 85,
                 "owner": "google",
                 "repo": "styleguide",
-                "stars": 39886,
+                "stars": 39890,
                 "topics": [
                   "cpplint",
                   "style-guide",
@@ -970,7 +970,7 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2026-04-25T14:15:25Z",
-                "open_issues": 47,
+                "open_issues": 49,
                 "owner": "danhuss",
                 "repo": "awesome-sql",
                 "stars": 456,
@@ -1175,7 +1175,7 @@
                 "open_issues": 11,
                 "owner": "chentsulin",
                 "repo": "awesome-graphql",
-                "stars": 15179,
+                "stars": 15177,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -1205,10 +1205,10 @@
                 "language": null,
                 "license": "NOASSERTION",
                 "last_commit": "2026-10-26T05:58:54Z",
-                "open_issues": 14,
+                "open_issues": 15,
                 "owner": "facundofarias",
                 "repo": "awesome-websockets",
-                "stars": 1861,
+                "stars": 1862,
                 "topics": [
                   "html5-websockets",
                   "node-websocket",
@@ -1425,10 +1425,10 @@
                 "language": null,
                 "license": "CC0-1.0",
                 "last_commit": "2026-11-24T22:37:32Z",
-                "open_issues": 16,
+                "open_issues": 17,
                 "owner": "github",
                 "repo": "gitignore",
-                "stars": 176488,
+                "stars": 176490,
                 "topics": [
                   "git",
                   "gitignore"
@@ -1477,10 +1477,10 @@
                 "language": null,
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-26T13:56:23Z",
-                "open_issues": 103,
+                "open_issues": 104,
                 "owner": "veggiemonk",
                 "repo": "awesome-docker",
-                "stars": 37315,
+                "stars": 37316,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -1527,7 +1527,7 @@
                 "open_issues": 6,
                 "owner": "agile6v",
                 "repo": "awesome-nginx",
-                "stars": 1304,
+                "stars": 1303,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -1560,11 +1560,11 @@
                 "id": 574523116,
                 "language": "MDX",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-29T03:12:54Z",
+                "last_commit": "2026-11-30T03:15:19Z",
                 "open_issues": 103,
                 "owner": "f",
                 "repo": "prompts.chat",
-                "stars": 178831,
+                "stars": 178928,
                 "topics": [
                   "ai",
                   "artificial-intelligence",
@@ -1614,10 +1614,10 @@
                 "language": null,
                 "license": "CC0-1.0",
                 "last_commit": "2026-11-29T04:27:26Z",
-                "open_issues": 3,
+                "open_issues": 2,
                 "owner": "TheJambo",
                 "repo": "awesome-testing",
-                "stars": 2434,
+                "stars": 2435,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -1854,10 +1854,10 @@
                 "language": null,
                 "license": "CC0-1.0",
                 "last_commit": "2024-09-01T20:32:39Z",
-                "open_issues": 383,
+                "open_issues": 387,
                 "owner": "sdras",
                 "repo": "awesome-actions",
-                "stars": 28473,
+                "stars": 28478,
                 "topics": [
                   "actions",
                   "actions-list",
@@ -1893,11 +1893,11 @@
                 "id": 671825,
                 "language": "Java",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-29T00:14:53Z",
-                "open_issues": 2123,
+                "last_commit": "2026-11-30T11:44:17Z",
+                "open_issues": 2124,
                 "owner": "Graylog2",
                 "repo": "graylog2-server",
-                "stars": 8188,
+                "stars": 8189,
                 "topics": [
                   "amqp",
                   "gelf",
@@ -2083,7 +2083,7 @@
                 "open_issues": 319,
                 "owner": "adam-p",
                 "repo": "markdown-here",
-                "stars": 60241,
+                "stars": 60243,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:23:54.254Z"
@@ -2104,7 +2104,7 @@
                 "open_issues": 1,
                 "owner": "matiassingers",
                 "repo": "awesome-readme",
-                "stars": 21785,
+                "stars": 21786,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -2167,7 +2167,7 @@
             "open_issues": 71,
             "owner": "ByteByteGoHq",
             "repo": "system-design-101",
-            "stars": 91458,
+            "stars": 91466,
             "topics": [
               "aws",
               "cloud-computing",
@@ -2199,7 +2199,7 @@
             "open_issues": 4,
             "owner": "Developer-Y",
             "repo": "cs-video-courses",
-            "stars": 85091,
+            "stars": 85100,
             "topics": [
               "algorithms",
               "bioinformatics",
@@ -2239,7 +2239,7 @@
             "open_issues": 4,
             "owner": "karanpratapsingh",
             "repo": "system-design",
-            "stars": 47092,
+            "stars": 47137,
             "topics": [
               "architecture",
               "distributed-systems",
@@ -2271,7 +2271,7 @@
             "open_issues": 0,
             "owner": "awesome-foss",
             "repo": "awesome-sysadmin",
-            "stars": 35860,
+            "stars": 35863,
             "topics": [
               "awesome",
               "awesome-list",
@@ -2302,7 +2302,7 @@
             "open_issues": 13,
             "owner": "kuchin",
             "repo": "awesome-cto",
-            "stars": 35810,
+            "stars": 35814,
             "topics": [
               "architecture",
               "awesome",
@@ -2338,7 +2338,7 @@
             "open_issues": 35,
             "owner": "imthenachoman",
             "repo": "How-To-Secure-A-Linux-Server",
-            "stars": 32113,
+            "stars": 32116,
             "topics": [
               "cc-by-sa",
               "hardening",
@@ -2368,7 +2368,7 @@
             "open_issues": 5,
             "owner": "Sairyss",
             "repo": "domain-driven-hexagon",
-            "stars": 15044,
+            "stars": 15049,
             "topics": [
               "architectural-patterns",
               "architecture",
@@ -2410,7 +2410,7 @@
             "open_issues": 19,
             "owner": "Ignitetechnologies",
             "repo": "Mindmap",
-            "stars": 9609,
+            "stars": 9610,
             "topics": []
           },
           "first_seen": "2026-08-28T14:23:54.254Z"
@@ -2465,7 +2465,7 @@
             "language": null,
             "license": "NOASSERTION",
             "last_commit": "2026-11-11T22:19:27Z",
-            "open_issues": 4,
+            "open_issues": 5,
             "owner": "networktocode",
             "repo": "awesome-network-automation",
             "stars": 2901,
@@ -2527,7 +2527,7 @@
             "open_issues": 1,
             "owner": "Sairyss",
             "repo": "system-design-patterns",
-            "stars": 1290,
+            "stars": 1291,
             "topics": [
               "architecture-pattern",
               "design-patterns",
@@ -2548,7 +2548,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T10:32:12.687Z",
+    "last_updated": "2026-11-30T11:44:38.772Z",
     "original_repository_info": {
       "archived": false,
       "description": "📃 White paper for Backend developers",
